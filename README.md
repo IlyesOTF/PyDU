@@ -46,10 +46,11 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 
 | ID | Fonctionnalité | Description | Dépendances |
 |----|----------------|-------------|--------------|
-| #7 | Barre de progression | Affiche en temps réel la progression de l’analyse à l’aide (style barre de chargement) | #2 |
+| #7 | Icone de chargement | Affiche en temps réel une icone de chargement | #2 |
 | #8 | Bouton “Ouvrir dans l’explorateur” | Ajoute un bouton qui copie le chemin du dossier courant pour l’ouvrir facilement via le gestionnaire de fichiers (voir automatiquement en 1 clic) | #6 |
 | #9 | Thème clair/sombre + auto | Permet de basculer entre un thème clair, sombre ou automatique selon le système de l’utilisateur | #4 |
 | #10 | Statistiques rapides | Affiche en en-tête des indicateurs tels que : nombre total de fichiers, nombre total de dossiers, plus gros fichier et dossier | #2 |
+| #11 | Analyse ciblée (sur répertoire) | Concentre l'analyse de l'encombrement sur un répertoire spécifique | #5 #6 |
 
 ---
 
@@ -58,7 +59,7 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 | Priorité | Fonctionnalités |
 |----------|-----------------|
 | **Haute (obligatoire – noyau minimal)** | #1, #2, #3, #4, #5, #6 |
-| **Moyenne (fonctionnalités utiles)** | #7, #10 |
+| **Moyenne (fonctionnalités utiles)** | #7, #10, #11 |
 | **Faible (confort / esthétique / bonus)** | #8, #9 |
 
 ---
@@ -76,6 +77,7 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 | #8 Bouton “Ouvrir dans l’explorateur” | #6 |
 | #9 Thème clair/sombre + auto | #4 |
 | #10 Statistiques rapides | #2 |
+| #11 | Analyse ciblée (sur répertoire) | #5 #6 |
 
 ---
 
