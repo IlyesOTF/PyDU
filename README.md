@@ -31,14 +31,14 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 
 | ID | Fonctionnalité | Description | Dépendances |
 |----|----------------|-------------|--------------|
-| #1 | Parcours récursif d’un répertoire | Exploration complète d’un dossier et de ses sous-dossiers | Aucune |
-| #2 | Calcul des tailles | Calcule la taille de chaque fichier et additionne les tailles pour les dossiers | #1 |
+| #1 | Parcours récursif d’un répertoire | Exploration complète d’un dossier et ses sous-dossiers | Aucune |
+| #2 | Calcul des tailles | Calcule la taille de chaque fichier + additionne les tailles pour les dossiers | #1 |
 | #3 | Export JSON de la structure | Enregistre la structure des répertoires et leurs tailles dans un fichier JSON | #2 |
-| #4 | Génération du rapport HTML | Crée un fichier HTML embarquant les données JSON et un canevas d’affichage | #3 |
-| #5 | Visualisation interactive (treemap) | Représente l’arborescence sous forme de surface proportionnelle à l’encombrement | #4 |
+| #4 | Génération du rapport HTML | Crée un fichier HTML avec les données JSON + affichage | #3 |
+| #5 | Visualisation interactive (treemap) | Représente l’arborescence sous forme de surface proportionnelle à la taille | #4 |
 | #6 | Navigation dans la treemap | Clic pour “zoomer” dans un sous-répertoire et bouton de retour vers le répertoire parent | #5 |
 
-✅ À la fin des fonctionnalités **#1 → #6**, on obtient un outil complet capable d’analyser une arborescence et d’en afficher une **carte interactive** dans un navigateur.
+✅ À la fin des fonctionnalités **#1 → #6**, on obtient un outil complet capable d’analyser une arborescence et d’en afficher une **carte interactive** dans notre navigateur.
 
 ---
 
