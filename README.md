@@ -77,7 +77,7 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 | #8 Bouton “Ouvrir dans l’explorateur” | #6 |
 | #9 Thème clair/sombre + auto | #4 |
 | #10 Statistiques rapides | #2 |
-| #11 | Analyse ciblée (sur répertoire) | #5 #6 |
+| #11 Analyse ciblée (sur répertoire) | #5 #6 |
 
 ---
 
