@@ -84,7 +84,7 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 ## 5. Technologies utilisées
 
 - **Python 3.12**
-  - Modules standard : `pathlib`, `os`, `argparse`, `json`, `time`
+  - Modules standard : `pathlib`, `os`, `argparse`, `json`, `time`, `webbrowser`
 - **Web (visualisation)**
   - `HTML5`, `CSS3`, `JavaScript`
   - **D3.js v7** pour la treemap interactive
