@@ -85,7 +85,6 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
 
 - **Python 3.12**
   - Modules standard : `pathlib`, `os`, `argparse`, `json`, `time`
-  - Module externe : `tqdm` *(pour la barre de progression)*
 - **Web (visualisation)**
   - `HTML5`, `CSS3`, `JavaScript`
   - **D3.js v7** pour la treemap interactive
