@@ -73,7 +73,7 @@ def main():
 
     tree_data = parcoursDir(target_path)
     
-    json_str = json.dumps(tree_data, ensure_ascii=False)
+    json_str = json.dump(tree_data, ensure_ascii=False)
 
     # Injection JSON dans le HTML
     final_html = HTML_TEMPLATE.replace("__DONNEES_JSON__", json_str)
