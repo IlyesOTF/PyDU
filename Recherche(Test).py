@@ -1,16 +1,3 @@
-import argparse
-import sys
-from pathlib import Path
-import json
-
-def convertiseur(size, index=0):
-    units = ["o", "Ko", "Mo", "Go", "To"]
-    if size < 1024 or index == len(units) - 1:
-        return f"{size} {units[index]}"   
-    else:
-        return convertiseur(size / 1024, index + 1)
-
-
 def parcoursDir(path: Path):
     
     node = {
