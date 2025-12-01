@@ -1,0 +1,97 @@
+/* Layout global */
+body, html { 
+    height: 100%; 
+    margin: 0; 
+    padding: 0; 
+    overflow: hidden;
+    background-color: #0f0f0f;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header - 15% */
+header { 
+    height: 15%; 
+    min-height: 80px; 
+    padding: 0 20px;
+    border-bottom: 1px solid #333; 
+    background-color: #181818; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+h4 { margin: 0; font-size: 1.2rem; margin-bottom: 10px; padding-inline: 20px; }
+
+.path-crumb { color: #888; font-weight: bold; font-family: monospace; }
+
+.controls {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding-inline: 20px;
+}
+
+/* Chart area - 85% */
+#chart { 
+    height: 85%; 
+    width: 100%; 
+    position: relative; 
+    background-color: #111;
+}
+
+/* Nodes */
+.node {
+    position: absolute;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    font-family: sans-serif; font-size: 11px; color: white;
+    border-radius: 6px;
+    transition: transform 0.1s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Dossier */
+.is-folder {
+    border: 2px solid #e0c060;
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    z-index: 5;
+}
+.is-folder:hover {
+    z-index: 10;
+    filter: brightness(1.2);
+    border-color: #fff;
+    transform: scale(0.99);
+}
+.is-folder::before { content: "📁"; font-size: 24px; display: block; margin-bottom: 5px; }
+
+/* Fichier */
+.is-file {
+    border: 1px solid rgba(255,255,255,0.1);
+    z-index: 1;
+}
+.is-file:hover {
+    z-index: 10;
+    filter: brightness(1.1);
+    border: 1px solid white;
+}
+.is-file::before { content: "📄"; font-size: 14px; opacity: 0.6; margin-bottom: 2px; }
+
+/* Bouton retour */
+#btn-back { padding: 5px 20px; font-size: 0.9rem; width: auto;}
+
+.btn-hidden {
+    color : #ccc;
+    pointer-events: none;
+    cursor: default;
+}
+.btn-visible {
+    visibility: visible;
+}
