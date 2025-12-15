@@ -107,5 +107,5 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
   - Hiérarchie D3 + hiérarchie fichiers/dossier (js)
   - Dessin des blocs (js)
   - Click pour copier (js)
-  - Initialisation
+  - Initialisation (js)
 ---
