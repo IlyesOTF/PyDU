@@ -5,7 +5,6 @@
     <title>PyDU</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
     <link rel="stylesheet" href="style.css">
-    
     <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
@@ -13,12 +12,16 @@
         <h4><span id="path-display" class="path-crumb">Racine</span></h4>
         
         <div class="controls">
-            <small id="info" style="color:#888;">Chargement...</small>
+            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px;">
+                <small id="info" style="color:#888;">Chargement...</small>
+                <small id="count-info" style="color:#aaa; font-size: 0.85em;"></small>
+            </div>
             <button id="btn-back" class="outline contrast">Retour</button>
         </div>
     </header>
 
     <div id="chart"></div>
+    <div id="copy-notification">📋 Chemin copié !</div>
 
     <script src="script.js"></script>
 </body>
