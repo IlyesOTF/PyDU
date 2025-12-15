@@ -1,7 +1,5 @@
 # Sources et Références du Projet PyDU
 
-Ce document recense les ressources pédagogiques, techniques et les tutoriels utilisés pour le développement de l'outil d'analyse disque PyDU.
-
 ## 🎓 Support de Cours
 * **Cours de référence (Python L3)**
     * **Auteur** : Franck Pommereau (Université d'Évry / Paris-Saclay)
