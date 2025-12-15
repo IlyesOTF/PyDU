@@ -91,3 +91,21 @@ L’utilisateur pourra explorer les sous-dossiers, zoomer et revenir en arrière
   - Thème clair/sombre via `prefers-color-scheme` et script JS
 
 ---
+
+## 6. Répartition des taches
+
+- **Ilyes**
+  - fonction Main (python)
+  - Choix du framework CSS et peaufinage (css)
+  - Calcul taille dispo + maj ui + reset graphique (js)
+  - Calcul tremap + texte intelligent (js)
+  - Clique pour zoomer (js)
+  - Bouton retour (js)
+- **Julien**
+  - fonction ParoursDir (python)
+  - Outil de formatage (js)
+  - Hiérarchie D3 + hiérarchie fichiers/dossier (js)
+  - Dessin des blocs (js)
+  - Click pour copier (js)
+  - Initialisation
+---
