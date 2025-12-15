@@ -156,11 +156,6 @@ HTML_TEMPLATE = """
         // Initialisation
         if(rawData) {
             draw(rawData);
-            // Redessiner si la fenêtre change de taille
-            window.addEventListener('resize', () => {
-                // Petit délai pour laisser le temps au navigateur de recalculer les 15%
-                setTimeout(() => draw(historyStack.length > 0 ? historyStack[historyStack.length-1] : rawData), 100);
-            });
         } else {
             document.body.innerHTML = "<h2 style='color:white;text-align:center;margin-top:20%;'>Erreur : Pas de données JSON injectées.</h2>";
         }
